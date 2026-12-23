@@ -273,3 +273,6 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--gold);outline-of
 @media (max-width:1180px){.nav > a:not(.btn){display:none}.mnav{display:block}}
 .cfig .cimg{aspect-ratio:1/1;background:#9C9C9C}
 .cfig img{object-fit:contain}
+.work .art svg,.concept .art svg,.page-hero .art svg{width:100%;height:100%;display:block}
+.page-hero .art{width:300px;height:375px;bottom:auto;top:50%;transform:translateY(-40%);opacity:1;border:1px solid #2C3B63}
+#name .prose h2{font-size:30px;margin:30px 0 8px}
