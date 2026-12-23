@@ -271,3 +271,5 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--gold);outline-of
 .cfig figcaption a{color:#7A7F8C}
 .nav{gap:24px}.nav a{font-size:14.5px}
 @media (max-width:1180px){.nav > a:not(.btn){display:none}.mnav{display:block}}
+.cfig .cimg{aspect-ratio:1/1;background:#9C9C9C}
+.cfig img{object-fit:contain}
